@@ -1,0 +1,15 @@
+import { initializeApp } from 'firebase/app';
+import { getAuth, GoogleAuthProvider } from 'firebase/auth';
+import { getFirestore, enableIndexedDbPersistence } from 'firebase/firestore';
+import { getStorage } from 'firebase/storage';
+import firebaseConfigRaw from '../../firebase-applet-config.json';
+
+const app = initializeApp(firebaseConfigRaw);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
+export const storage = getStorage(app);
+export const googleProvider = new GoogleAuthProvider();
+
+if (typeof window !== 'undefined') {
+  enableIndexedDbPersistence(db).catch(console.error);
+}

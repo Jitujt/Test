@@ -1,0 +1,33 @@
+export type Language = 'en' | 'hi';
+export const translations = {
+  en: {
+    appName: 'Test Academy',
+    home: 'Home',
+    tests: 'Tests',
+    aiSolver: 'AI Solver',
+    settings: 'Settings',
+    available: 'Available',
+    testHistory: 'Test History',
+    score: 'Score',
+    loginWithGoogle: 'Login with Google',
+    adminPanel: 'Admin Panel',
+    notes: 'Notes',
+    saveNote: 'Save Note',
+    // ... complete list as in the log above
+  },
+  hi: {
+    appName: 'टेस्ट एकेडमी',
+    home: 'होम',
+    tests: 'टेस्ट',
+    aiSolver: 'AI सॉल्वर',
+    settings: 'सेटिंग्स',
+    available: 'उपलब्ध',
+    testHistory: 'टेस्ट इतिहास',
+    score: 'स्कोर',
+    loginWithGoogle: 'गूगल से लॉगिन करें',
+    adminPanel: 'एडमिन पैनल',
+    notes: 'नोट्स',
+    saveNote: 'नोट सेव करें',
+    // ... complete list as in the log above
+  }
+};

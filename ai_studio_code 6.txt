@@ -1,0 +1,14 @@
+import { GoogleGenAI } from "@google/genai";
+
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+
+export async function solveProblem(prompt: string, language: 'en' | 'hi', imageData?: string) {
+  const model = "gemini-3-flash-preview";
+  // Instructions to be bilingual and educational
+  const response = await ai.models.generateContent({
+    model,
+    contents: { parts: [{ text: prompt }] },
+    config: { systemInstruction: "..." }
+  });
+  return response.text;
+}
